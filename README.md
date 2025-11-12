@@ -23,6 +23,20 @@ Se implementó un marco de evaluación basado en cinco ejes clave:
 
 ---
 
+## 💻 Tecnologías y Librerías
+
+El análisis de datos y la visualización del proyecto se desarrollaron utilizando **Python** y las siguientes librerías:
+
+| Librería       | Propósito                                                              |
+| :------------- | :--------------------------------------------------------------------- |
+| **Pandas**     | Carga, manipulación y limpieza de los conjuntos de datos.              |
+| **NumPy**      | Soporte para operaciones numéricas y matemáticas de alto rendimiento.  |
+| **Matplotlib** | Generación de gráficos estáticos para análisis exploratorio.           |
+| **Seaborn**    | Visualizaciones estadísticas más atractivas y complejas.               |
+| **Folium**     | Creación de mapas interactivos para el análisis geográfico y de calor. |
+
+---
+
 ## 💡 Conclusión y Recomendación Final
 
 El análisis integral de todos los ejes de desempeño ofrece un perfil claro para cada unidad:
