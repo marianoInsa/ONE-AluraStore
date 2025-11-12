@@ -17,7 +17,7 @@ Se implementó un marco de evaluación basado en cinco ejes clave:
 1.  **Análisis de Facturación:** Evaluación del volumen de ingresos brutos generados por cada tienda.
 2.  **Ventas por Categoría:** Identificación de patrones de demanda y homogeneidad en el mix de productos (Muebles, Electrónicos, Juguetes, etc.).
 3.  **Calificación Promedio de la Tienda:** Medición de la satisfacción del cliente y la calidad del servicio.
-4. **Productos más y menos vendidos:** Análisis del desempeño de las tiendas sobre los productos tendencia.
+4.  **Productos más y menos vendidos:** Análisis del desempeño de las tiendas sobre los productos tendencia.
 5.  **Análisis de Costos Operativos:** Foco en el Costo de Envío Promedio como indicador clave de eficiencia logística.
 6.  **(Extra) Desempeño Geográfico:** Uso de mapas de calor para identificar la concentración de ventas en áreas urbanas de alto valor (e.g., Bogotá, Medellín, Cali).
 
@@ -27,13 +27,12 @@ Se implementó un marco de evaluación basado en cinco ejes clave:
 
 El análisis integral de todos los ejes de desempeño ofrece un perfil claro para cada unidad:
 
-| Tienda       | Promedio Estimado | Evaluación Resumida                            |
+| Tienda       | Promedio Estimado | Evaluación Resumida                          |
 | :----------- | :---------------: | :------------------------------------------- |
-| **Tienda 1** |        ⭐⭐⭐⭐       | Alta rentabilidad, baja eficiencia logística |
-| **Tienda 2** |       ⭐⭐⭐⭐🌟      | Mejor desempeño integral                     |
-| **Tienda 3** |        ⭐⭐⭐       | Buena reputación, menor volumen comercial    |
-| **Tienda 4** |        ⭐⭐⭐        | Eficiente pero poco rentable                 |
-
+| **Tienda 1** |     ⭐⭐⭐⭐      | Alta rentabilidad, baja eficiencia logística |
+| **Tienda 2** |    ⭐⭐⭐⭐🌟     | Mejor desempeño integral                     |
+| **Tienda 3** |      ⭐⭐⭐       | Buena reputación, menor volumen comercial    |
+| **Tienda 4** |       ⭐⭐        | Eficiente pero poco rentable                 |
 
 **Recomendación:**
 
